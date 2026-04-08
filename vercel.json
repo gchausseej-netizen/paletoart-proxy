@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://paleto.nanocorp.app/$1"
+    }
+  ]
+}
